@@ -1,3 +1,5 @@
+**[Launch the Interactive ROI Calculator](https://mc-1290.github.io/ROI-calculator/)**
+
 # AI Infrastructure ROI Calculator
 
 ## Project Overview
